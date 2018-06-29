@@ -5,7 +5,7 @@
     //文本改变
     editText.textChanges { ... }
 
-interval
+#### interval
 
     T.interval(10f) { //整数为秒 10f为10s 0.5f为0.5s也就是500ms
         //开始时
@@ -18,7 +18,7 @@ interval
 
 
 
-throttle
+#### throttle
 
     //节流器
     //使用在view事件中
